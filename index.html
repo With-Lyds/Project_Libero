@@ -1,55 +1,116 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project Libero</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Libero</title>
 
-    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">
+
 </head>
-
 <body>
 
-    <header>
-        <h1>🏐 PROJECT LIBERO</h1>
-        <p>El comienzo de la historia de Lyds.</p>
-    </header>
+<div class="page active" id="home">
 
-    <main>
+<h1>🏐 PROJECT LIBERO</h1>
 
-        <section class="card">
-            <h2>🎯 Sueño actual</h2>
-            <p>Entrar en un club.</p>
-        </section>
+<div class="card">
+<h2>🎯 Sueño actual</h2>
+<p>Entrar en un club.</p>
+</div>
 
-        <section class="card">
-            <h2>⭐ Nivel</h2>
-            <p>Nivel 1</p>
+<div class="card">
+<h2>⭐ Nivel 1</h2>
 
-            <div class="xp-bar">
-                <div class="xp"></div>
-            </div>
+<div class="xp-bar">
+<div class="xp"></div>
+</div>
 
-            <p>0 / 100 XP</p>
-        </section>
+<p>0 / 100 XP</p>
 
-        <section class="card">
-            <h2>🔥 Racha</h2>
-            <p>0 días</p>
-        </section>
+</div>
 
-        <section class="card">
-            <h2>💬 Frase del día</h2>
-            <p>"No hace falta entrenar perfecto. Hace falta volver mañana."</p>
-        </section>
+<div class="card">
 
-        <button id="trainButton">
-            EMPEZAR ENTRENAMIENTO
-        </button>
+<h2>🔥 Racha</h2>
 
-    </main>
+<p>0 días</p>
 
-    <script src="script.js"></script>
+</div>
+
+</div>
+
+<div class="page" id="training">
+
+<h1>🏐 Entrenamiento</h1>
+
+<div class="card">
+
+<h2>Misión del día</h2>
+
+<p>Recepciones contra la pared.</p>
+
+<button id="trainButton">
+
+Completar entrenamiento
+
+</button>
+
+</div>
+
+</div>
+
+<div class="page" id="calendar">
+
+<h1>📅 Calendario</h1>
+
+<div class="card">
+
+<p>Muy pronto...</p>
+
+</div>
+
+</div>
+
+<div class="page" id="avatar">
+
+<h1>👤 Lyds</h1>
+
+<div class="card">
+
+<p>Avatar próximamente.</p>
+
+</div>
+
+</div>
+
+<div class="page" id="stats">
+
+<h1>📊 Estadísticas</h1>
+
+<div class="card">
+
+<p>Sin datos todavía.</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<button onclick="changePage('home')">🏠</button>
+
+<button onclick="changePage('training')">🏐</button>
+
+<button onclick="changePage('calendar')">📅</button>
+
+<button onclick="changePage('avatar')">👤</button>
+
+<button onclick="changePage('stats')">📊</button>
+
+</nav>
+
+<script src="script.js"></script>
 
 </body>
 </html>
