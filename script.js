@@ -1,16 +1,29 @@
-const xpBar = document.querySelector(".xp");
+const pages=document.querySelectorAll(".page");
 
-let xp = 0;
+function changePage(id){
 
-window.onload = () => {
-    setTimeout(() => {
-        xp = 25;
-        xpBar.style.width = xp + "%";
-    }, 700);
+pages.forEach(page=>{
+
+page.classList.remove("active");
+
+});
+
+document.getElementById(id).classList.add("active");
+
 }
 
-const button = document.getElementById("trainButton");
+const xp=document.querySelector(".xp");
 
-button.addEventListener("click", () => {
-    alert("🚧 El modo entrenamiento llegará en la versión 0.2");
+setTimeout(()=>{
+
+xp.style.width="25%";
+
+},500);
+
+const trainButton=document.getElementById("trainButton");
+
+trainButton.addEventListener("click",()=>{
+
+alert("🏐 Entrenamiento completado.");
+
 });
